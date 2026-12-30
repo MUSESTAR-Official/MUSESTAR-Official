@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" role="img"><title>MUSESTAR D emblem</title><defs>
+<linearGradient id="top" x1="70" y1="264" x2="397" y2="43" gradientUnits="userSpaceOnUse"><stop stop-color="#4834e7"/><stop offset=".50" stop-color="#5937e7"/><stop offset="1" stop-color="#a266e3"/></linearGradient>
+<linearGradient id="tip" x1="389" y1="122" x2="445" y2="253" gradientUnits="userSpaceOnUse"><stop stop-color="#7a47e5"/><stop offset="0.72" stop-color="#5d3ae7"/><stop offset="1" stop-color="#5135c9"/></linearGradient>
+<linearGradient id="upperRight" x1="335" y1="380" x2="699" y2="193" gradientUnits="userSpaceOnUse"><stop stop-color="#5d39e7"/><stop offset=".50" stop-color="#c77be1"/><stop offset="0.6555" stop-color="#df94df"/><stop offset="1" stop-color="#dcccdc"/></linearGradient>
+<linearGradient id="right" x1="487" y1="449" x2="711" y2="532" gradientUnits="userSpaceOnUse"><stop stop-color="#3e2bd1"/><stop offset="0.1529" stop-color="#432de8"/><stop offset=".65" stop-color="#5432e7"/><stop offset="1" stop-color="#7446e6"/></linearGradient>
+<linearGradient id="lower" x1="400" y1="416" x2="58" y2="547" gradientUnits="userSpaceOnUse"><stop stop-color="#643be6"/><stop offset=".57" stop-color="#c57ae1"/><stop offset="0.7081" stop-color="#df93df"/><stop offset="1" stop-color="#dcc9dc"/></linearGradient>
+<radialGradient id="bottomLight" cx="383" cy="698" r="290" gradientUnits="userSpaceOnUse"><stop stop-color="#dccedc"/><stop offset="0.4782" stop-color="#df94df" stop-opacity="0.8763"/><stop offset=".58" stop-color="#d288e0" stop-opacity=".85"/><stop offset="1" stop-color="#643be6" stop-opacity="0"/></radialGradient>
+<linearGradient id="foldA" x1="220" y1="359" x2="250" y2="309" gradientUnits="userSpaceOnUse"><stop stop-color="#3c2d95"/><stop offset="1" stop-color="#5035dc"/></linearGradient>
+<linearGradient id="foldB" x1="490" y1="357" x2="535" y2="398" gradientUnits="userSpaceOnUse"><stop stop-color="#4230ab"/><stop offset="0.5751" stop-color="#4d2fe8"/><stop offset="1" stop-color="#562ee7"/></linearGradient>
+<linearGradient id="darkText" x1="62" y1="0" x2="700" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#e0e6ff"/><stop offset=".55" stop-color="#b6baff"/><stop offset="1" stop-color="#ded5ff"/></linearGradient>
+<linearGradient id="customWord" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#8068ff"/><stop offset="1" stop-color="#df9cf4"/></linearGradient></defs><g transform="translate(0 19)"><g id="musestar-emblem">
+<path fill="url(#foldA)" d="M220 359 247 308 269 332Z"/>
+<path fill="url(#top)" d="M59 203 312 219 298 200 389 25 469 205 432 273 389 128 345 266 209 262 247 308 220 359Z"/>
+<path fill="url(#tip)" d="M389 128 432 273 469 205 389 25 405 146Z" opacity=".29"/>
+<path fill="url(#foldB)" d="M491 356 524 350 511 400Z"/>
+<path fill="url(#right)" d="M524 350 712 536 481 489Z"/>
+<path fill="url(#lower)" fill-rule="evenodd" d="M48 548 287 309 344 306 252 451 402 416 473 516 383 698 297 524 313 498Z M385 464 352 523 383 598 417 523Z"/>
+<path fill="url(#bottomLight)" fill-rule="evenodd" d="M48 548 287 309 344 306 252 451 402 416 473 516 383 698 297 524 313 498Z M385 464 352 523 383 598 417 523Z"/>
+<path fill="url(#upperRight)" fill-rule="evenodd" d="M336 381 505 208 705 185 573 339Z M474 312 524 264 601 242 550 300Z"/>
+</g></g></svg>

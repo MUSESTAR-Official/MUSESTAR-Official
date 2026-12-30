@@ -116,10 +116,11 @@ def svg(width, height, title, description, body, theme):
 
 
 def brand_image(name, x, y, width, height):
-    # Inline the original PNG so the SVG works as a GitHub README image.
-    encoded = base64.b64encode((ASSETS / "brand" / name).read_bytes()).decode("ascii")
+    # Separate SVG data URLs keep the card self-contained and isolate gradient IDs.
+    source = (ASSETS / "brand" / name).read_text(encoding="utf-8")
+    encoded = base64.b64encode(source.encode("utf-8")).decode("ascii")
     return (f'<image x="{x}" y="{y}" width="{width}" height="{height}" '
-            f'href="data:image/png;base64,{encoded}"/>')
+            f'href="data:image/svg+xml;base64,{encoded}"/>')
 
 
 def hero(theme):
@@ -134,13 +135,13 @@ def hero(theme):
     body += '<rect x="56" y="32" width="177" height="28" rx="14" class="soft"/>'
     body += '<circle cx="71" cy="46" r="3" class="accent"/>'
     body += text(83, 50, "WELCOME TO MY ORBIT", 10, "accent", 600, 'letter-spacing="1.1"')
-    body += brand_image("musestar-wordmark.png", 44, 77, 460, 92)
+    body += brand_image("musestar-wordmark.svg", 45, 93, 460, 60)
     body += text(56, 207, "缪斯星 / 始于一份热爱", 23, "accent", 500)
-    body += brand_image("musestar-symbol.png", 736, 64, 128, 128)
+    body += brand_image("musestar-symbol.svg", 736, 64, 128, 128)
     # This point sits on the outer orbit, clear of the central brand symbol.
     body += '<circle cx="938" cy="196" r="4" class="accent"/>'
     body += text(916, 236, "MUSESTAR.CC  ↗", 11, "muted", 500, 'text-anchor="end" letter-spacing="1"')
-    return svg(960, 264, "MUSESTAR · 缪斯星", "MUSESTAR 原版 Logo · 缪斯星 / 始于一份热爱", body, theme)
+    return svg(960, 264, "MUSESTAR · 缪斯星", "MUSESTAR Logo · 缪斯星 / 始于一份热爱", body, theme)
 
 
 def stats(data, theme):
